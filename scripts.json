@@ -1,0 +1,46 @@
+{
+  "manifestVersion": 1,
+  "name": "Brogun's Script Library",
+  "scripts": [
+    {
+      "id": "net-reset",
+      "name": "Reset Network Stack",
+      "description": "Flush DNS, reset Winsock and TCP/IP",
+      "category": "Network",
+      "path": "scripts/net-reset.ps1",
+      "requiresAdmin": true,
+      "mode": "file",
+      "confirm": "This resets network settings and may disconnect you briefly. Continue?"
+    },
+    {
+      "id": "sysinfo",
+      "name": "System Info Report",
+      "description": "Print hardware and OS summary",
+      "category": "Diagnostics",
+      "path": "scripts/sysinfo.ps1",
+      "requiresAdmin": false,
+      "mode": "inline"
+    },
+    {
+      "id": "debloat",
+      "name": "Debloat Windows",
+      "description": "Remove common preinstalled apps",
+      "category": "Setup",
+      "path": "scripts/debloat.ps1",
+      "args": ["-Quiet"],
+      "requiresAdmin": true,
+      "mode": "file",
+      "sha256": ""
+    },
+    {
+      "id": "external-example",
+      "name": "Script hosted elsewhere",
+      "description": "Uses a full URL instead of a repo path",
+      "category": "Other",
+      "url": "https://raw.githubusercontent.com/someuser/somerepo/main/tool.ps1",
+      "requiresAdmin": false,
+      "mode": "file",
+      "confirm": "This runs a script from a different repository. Continue?"
+    }
+  ]
+}
